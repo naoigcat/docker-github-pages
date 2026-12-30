@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM ruby:3.3.4-slim
+FROM ruby:4.0.0-slim
 
 LABEL maintainer="naoigcat <17925623+naoigcat@users.noreply.github.com>"
 LABEL org.opencontainers.image.title="github-pages"
